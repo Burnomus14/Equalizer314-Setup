@@ -84,9 +84,13 @@ tbody tr:hover{background:rgba(59,130,246,.11)}
 @media(max-width:600px){body{padding:16px}.recommendation-grid,.goal-grid{grid-template-columns:1fr}.card .btn{margin:0 4px 8px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 /* One UI-inspired portal theme */
-:root{color-scheme:light;--text:#171a21;--muted:#697386;--blue:#2563eb;--blue-strong:#1d4ed8;--line:#e4e8f0;--surface:#fff;--page:#f4f6fa;--soft:#f6f8fc;--soft-blue:#f1f6ff;--accent-soft:#eaf1ff;--accent-ink:#1f4fae;--tab-bg:#e9edf4;--hover:#f5f8ff;--focus:#7da5f8;--glass-edge:#e4e8f0;--hero-radius:32px;--card-radius:22px;--control-radius:18px;--soft-radius:16px;--shadow:0 12px 36px rgba(32,48,80,.07);--page-background:radial-gradient(ellipse at 92% 0%,rgba(37,99,235,.08),transparent 30%)}
-body[data-theme="oneui7"]{--text:#211b35;--muted:#716b83;--blue:#6952d8;--blue-strong:#5140bd;--line:#e6e1f1;--page:#f5f2fb;--soft:#f9f7fe;--soft-blue:#f3efff;--accent-soft:#eee9ff;--accent-ink:#4e3baa;--tab-bg:#eae5f5;--hover:#f4f0ff;--focus:#9b8bea;--glass-edge:#e6e1f1;--hero-radius:30px;--card-radius:24px;--control-radius:19px;--soft-radius:17px;--shadow:0 12px 36px rgba(63,47,112,.09);--page-background:radial-gradient(ellipse at 92% 0%,rgba(105,82,216,.12),transparent 32%),linear-gradient(140deg,#f8f6fc,#f1eff9)}
-body[data-theme="oneui6"]{--text:#18212c;--muted:#697887;--blue:#087de1;--blue-strong:#0069c4;--line:#dce4eb;--page:#f2f5f8;--soft:#f3f6f8;--soft-blue:#edf6ff;--accent-soft:#e2f1ff;--accent-ink:#075da8;--tab-bg:#e4ebf1;--hover:#edf6fd;--focus:#6bb7f3;--glass-edge:#dce4eb;--hero-radius:22px;--card-radius:18px;--control-radius:14px;--soft-radius:12px;--shadow:0 3px 12px rgba(30,48,70,.06);--page-background:linear-gradient(145deg,#f7f9fb,#eff3f7)}
+:root{color-scheme:light;--text:#171a21;--muted:#596577;--blue:#2563eb;--blue-strong:#1d4ed8;--line:#e4e8f0;--surface:#fff;--page:#f4f6fa;--soft:#f6f8fc;--soft-blue:#f1f6ff;--accent-soft:#eaf1ff;--accent-ink:#1f4fae;--tab-bg:#e9edf4;--hover:#f5f8ff;--focus:#2563eb;--glass-edge:#e4e8f0;--table-line:#edf0f5;--hero-radius:32px;--card-radius:22px;--control-radius:18px;--soft-radius:16px;--shadow:0 12px 36px rgba(32,48,80,.07);--page-background:radial-gradient(ellipse at 92% 0%,rgba(37,99,235,.08),transparent 30%)}
+body[data-theme="oneui7"]{--text:#211b35;--muted:#625d70;--blue:#6952d8;--blue-strong:#5140bd;--line:#e6e1f1;--page:#f5f2fb;--soft:#f9f7fe;--soft-blue:#f3efff;--accent-soft:#eee9ff;--accent-ink:#4e3baa;--tab-bg:#eae5f5;--hover:#f4f0ff;--focus:#5c47c4;--glass-edge:#e6e1f1;--hero-radius:30px;--card-radius:24px;--control-radius:19px;--soft-radius:17px;--shadow:0 12px 36px rgba(63,47,112,.09);--page-background:radial-gradient(ellipse at 92% 0%,rgba(105,82,216,.12),transparent 32%),linear-gradient(140deg,#f8f6fc,#f1eff9)}
+body[data-theme="oneui6"]{--text:#18212c;--muted:#586978;--blue:#006fc8;--blue-strong:#005ba7;--line:#dce4eb;--page:#f2f5f8;--soft:#f3f6f8;--soft-blue:#edf6ff;--accent-soft:#e2f1ff;--accent-ink:#075da8;--tab-bg:#e4ebf1;--hover:#edf6fd;--focus:#006fc8;--glass-edge:#dce4eb;--hero-radius:22px;--card-radius:18px;--control-radius:14px;--soft-radius:12px;--shadow:0 3px 12px rgba(30,48,70,.06);--page-background:linear-gradient(145deg,#f7f9fb,#eff3f7)}
+body[data-mode="dark"]{color-scheme:dark;--text:#f0f2f5;--muted:#aeb6c2;--line:#343a45;--surface:#181b22;--page:#101217;--soft:#20242c;--soft-blue:#1b2939;--accent-soft:#202a38;--accent-ink:#c3d8ff;--tab-bg:#20242c;--hover:#252b35;--focus:#9bc5ff;--glass-edge:#343a45;--table-line:#303640;--shadow:0 14px 40px rgba(0,0,0,.32);--page-background:linear-gradient(145deg,#171b23,#101217)}
+body[data-mode="amoled"]{color-scheme:dark;--text:#f2f3f5;--muted:#a6abb5;--line:#282b31;--surface:#050505;--page:#000;--soft:#0d0f12;--soft-blue:#101720;--accent-soft:#111925;--accent-ink:#c7dcff;--tab-bg:#0d0f12;--hover:#14181e;--focus:#a5caff;--glass-edge:#282b31;--table-line:#24272d;--shadow:0 0 0 rgba(0,0,0,0);--page-background:none}
+body[data-theme="oneui7"][data-mode="dark"],body[data-theme="oneui7"][data-mode="amoled"]{--accent-ink:#d4cbff}
+body[data-theme="oneui6"][data-mode="dark"],body[data-theme="oneui6"][data-mode="amoled"]{--accent-ink:#c7e2ff}
 body{max-width:1120px;padding:clamp(18px,4vw,48px);background:var(--page);background-image:var(--page-background);color:var(--text);animation:none}
 .page-shell{min-width:0}
 .hero{padding:clamp(24px,5vw,48px);margin-bottom:28px;border:1px solid var(--line);border-radius:var(--hero-radius);background:var(--surface);box-shadow:var(--shadow)}
@@ -114,11 +118,11 @@ h1{max-width:760px;margin:0;color:var(--text);font-size:clamp(2.35rem,6vw,4.2rem
 .search-wrap{margin:0 0 18px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 #search{display:block;width:100%;min-height:56px;margin:0;padding:15px 20px;border:1px solid var(--line);border-radius:var(--control-radius);background:var(--surface);color:var(--text);font-size:15px;box-shadow:0 4px 14px rgba(32,48,80,.04);backdrop-filter:none;-webkit-backdrop-filter:none}
-#search::placeholder{color:#8a93a3}
+#search::placeholder{color:var(--muted)}
 #search:focus{border-color:var(--focus);box-shadow:0 0 0 4px rgba(37,99,235,.12)}
 .tabs{display:flex;width:100%;max-width:100%;gap:8px;margin:18px 0 24px;padding:5px;border:1px solid var(--line);border-radius:20px;background:var(--tab-bg);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
 .tab-button{flex:1 1 0;min-width:0;padding:12px 14px;border:1px solid transparent;border-radius:var(--soft-radius);background:transparent;color:var(--muted);font-size:14px;white-space:nowrap;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
-.tab-button:hover{transform:none;border-color:transparent;background:rgba(255,255,255,.55)}
+.tab-button:hover{transform:none;border-color:transparent;background:var(--hover)}
 .tab-button[aria-selected="true"]{border-color:var(--surface);background:var(--surface);color:var(--blue);box-shadow:0 3px 10px rgba(32,48,80,.09)}
 .tab-button:focus-visible,.category-filter:focus-visible,.btn:focus-visible,.theme-settings-toggle:focus-visible,.theme-choice input:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 h2{margin:0 0 16px;color:var(--text);font-size:clamp(1.45rem,3vw,2rem);letter-spacing:-.035em}
@@ -135,21 +139,33 @@ h2{margin:0 0 16px;color:var(--text);font-size:clamp(1.45rem,3vw,2rem);letter-sp
 .category-filter:hover{transform:none;background:var(--soft)}
 .category-filter[aria-pressed="true"]{border-color:var(--blue);background:var(--blue);color:#fff;box-shadow:0 4px 10px rgba(37,99,235,.16);animation:none}
 .category-tag{backdrop-filter:none;-webkit-backdrop-filter:none}
+.category-tag-bass{color:#9a3412;background:#fff1e8;border-color:#fed7aa}
+.category-tag-midrange{color:#0e7490;background:#ecfeff;border-color:#a5f3fc}
+.category-tag-vocals{color:#9d174d;background:#fdf2f8;border-color:#fbcfe8}
+.category-tag-treble{color:#854d0e;background:#fefce8;border-color:#fef08a}
+.category-tag-neutral{color:#475569;background:#f1f5f9;border-color:#cbd5e1}
+.category-tag-general{color:#5b21b6;background:#f5f3ff;border-color:#ddd6fe}
+body[data-mode="dark"] .category-tag-bass,body[data-mode="amoled"] .category-tag-bass{color:#fed7aa;background:rgba(124,45,18,.3);border-color:rgba(249,115,22,.55)}
+body[data-mode="dark"] .category-tag-midrange,body[data-mode="amoled"] .category-tag-midrange{color:#a5f3fc;background:rgba(8,51,68,.45);border-color:rgba(34,211,238,.5)}
+body[data-mode="dark"] .category-tag-vocals,body[data-mode="amoled"] .category-tag-vocals{color:#fbcfe8;background:rgba(80,7,36,.4);border-color:rgba(244,114,182,.5)}
+body[data-mode="dark"] .category-tag-treble,body[data-mode="amoled"] .category-tag-treble{color:#fef08a;background:rgba(66,32,6,.45);border-color:rgba(250,204,21,.5)}
+body[data-mode="dark"] .category-tag-neutral,body[data-mode="amoled"] .category-tag-neutral{color:#e2e8f0;background:rgba(51,65,85,.5);border-color:rgba(148,163,184,.5)}
+body[data-mode="dark"] .category-tag-general,body[data-mode="amoled"] .category-tag-general{color:#ddd6fe;background:rgba(49,46,129,.4);border-color:rgba(167,139,250,.5)}
 .notice{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:var(--card-radius);background:var(--soft-blue);color:var(--muted);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
-.notice strong{color:#263b61}
+.notice strong{color:var(--text)}
 .flat-note{border-radius:0 var(--soft-radius) var(--soft-radius) 0;background:var(--soft);color:var(--muted)}
 .hrir-suggestions{padding:18px}
 .hrir-suggestions summary{color:var(--blue)}
 .hrir-category-options{border-color:var(--line);border-radius:var(--soft-radius);background:var(--soft)}
 .wrap{border:1px solid var(--line);border-radius:18px;background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none}
 table{font-size:14px}
-th,td{padding:12px;border-bottom:1px solid #edf0f5}
+th,td{padding:12px;border-bottom:1px solid var(--table-line)}
 th{position:sticky;top:0;background:var(--soft);color:var(--muted)}
 tbody tr:hover{background:var(--hover)}
 .theme-settings-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:var(--soft-radius);background:var(--surface);color:var(--text);cursor:pointer;box-shadow:0 3px 10px rgba(32,48,80,.06);transition:background .18s ease,transform .18s ease}
 .theme-settings-toggle:hover{background:var(--soft);transform:translateY(-1px)}
 .theme-settings-toggle svg{width:21px;height:21px}
-.theme-dialog{width:min(440px,calc(100% - 32px));max-width:none;padding:0;border:1px solid var(--line);border-radius:var(--hero-radius);background:var(--surface);color:var(--text);box-shadow:0 24px 80px rgba(18,28,48,.25)}
+.theme-dialog{width:min(440px,calc(100% - 32px));max-width:none;max-height:90vh;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;padding:0;border:1px solid var(--line);border-radius:var(--hero-radius);background:var(--surface);color:var(--text);box-shadow:0 24px 80px rgba(18,28,48,.25)}
 .theme-dialog::backdrop{background:rgba(18,28,48,.38);backdrop-filter:blur(4px)}
 .theme-dialog-inner{padding:24px}
 .theme-dialog-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:18px}
@@ -157,6 +173,7 @@ tbody tr:hover{background:var(--hover)}
 .theme-dialog p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
 .theme-dialog-close{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--muted);font-size:20px;cursor:pointer}
 .theme-options{display:grid;gap:10px;margin:0;padding:0;border:0}
+.theme-mode-options{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
 .theme-options legend{margin-bottom:10px;font-size:13px;font-weight:700}
 .theme-choice{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:var(--soft-radius);background:var(--surface);cursor:pointer;transition:border-color .18s ease,background .18s ease}
 .theme-choice:has(input:checked){border-color:var(--blue);background:var(--accent-soft)}
@@ -167,7 +184,7 @@ tbody tr:hover{background:var(--hover)}
 .theme-dialog-footer{display:flex;justify-content:flex-end;margin-top:18px}
 @media(max-width:600px){body{padding:16px}.hero{padding:24px 20px;border-radius:var(--hero-radius)}.brand-lockup{margin-bottom:26px}.hero-actions{display:grid;grid-template-columns:1fr}.hero-actions .btn{width:100%;text-align:center}.tabs{gap:4px;padding:4px}.tab-button{padding:11px 6px;font-size:12px}.recommendation-grid,.goal-grid{grid-template-columns:1fr}.recommendation-card{padding:16px}.wrap{margin-inline:-2px}.theme-dialog{border-radius:var(--hero-radius)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body data-theme="oneui8">
+</style></head><body data-theme="oneui8" data-mode="light">
 <main class="page-shell">
 <header class="hero">
 <div class="brand-lockup"><div class="brand-identity"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span><span class="brand-name">Equalizer314<small>SOUND LIBRARY</small></span></div><button type="button" class="theme-settings-toggle" id="theme-settings-toggle" aria-label="Appearance settings" aria-haspopup="dialog" aria-controls="theme-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"></path><path d="m19.4 15 .1.1a1.8 1.8 0 0 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 0 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 0 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3h-.2a1.8 1.8 0 0 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 0 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 0 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 0 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 0 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"></path></svg></button></div>
@@ -181,15 +198,20 @@ tbody tr:hover{background:var(--hover)}
 <p class="backup-note"><strong>About the restore backup:</strong> Includes 156 custom EQ presets only. Restore replaces the current custom-preset collection, keeps settings and bindings, and may correct invalid DSP values.</p>
 </header>
 <dialog id="theme-settings" class="theme-dialog" aria-labelledby="theme-settings-title">
-<form method="dialog" class="theme-dialog-inner">
+<div class="theme-dialog-inner">
 <div class="theme-dialog-header"><div><h2 id="theme-settings-title">Appearance</h2><p>Choose a visual style for this download page.</p></div><button type="button" class="theme-dialog-close" id="close-theme-settings" aria-label="Close appearance settings">&times;</button></div>
 <fieldset class="theme-options"><legend>Version-inspired styles</legend>
 <label class="theme-choice"><input type="radio" name="portal-theme" value="oneui8"><span class="theme-choice-copy"><strong>One UI 8</strong><small>Airy surfaces, generous curves, and soft blue accents</small></span></label>
 <label class="theme-choice"><input type="radio" name="portal-theme" value="oneui7"><span class="theme-choice-copy"><strong>One UI 7</strong><small>Violet accents, layered color, and rounded cards</small></span></label>
 <label class="theme-choice"><input type="radio" name="portal-theme" value="oneui6"><span class="theme-choice-copy"><strong>One UI 6</strong><small>Classic blue, crisp surfaces, and tighter corners</small></span></label>
 </fieldset>
+<fieldset class="theme-options theme-mode-options"><legend>Color mode</legend>
+<label class="theme-choice"><input type="radio" name="portal-mode" value="light"><span class="theme-choice-copy"><strong>Light</strong><small>Bright surfaces with dark text</small></span></label>
+<label class="theme-choice"><input type="radio" name="portal-mode" value="dark"><span class="theme-choice-copy"><strong>Dark</strong><small>Dim surfaces with light text</small></span></label>
+<label class="theme-choice"><input type="radio" name="portal-mode" value="amoled"><span class="theme-choice-copy"><strong>AMOLED</strong><small>Pure-black page and deep-black surfaces</small></span></label>
+</fieldset>
 <div class="theme-dialog-footer"><button type="button" class="btn blue" id="done-theme-settings">Done</button></div>
-</form>
+</div>
 </dialog>
 <div class="search-wrap"><label class="sr-only" for="search">Search recommendations, EQ presets, or HRIR profiles</label>
 <input type="search" id="search" aria-label="Search recommendations, EQ presets, or HRIR profiles" placeholder="Search presets and surround profiles..."></div>
@@ -794,29 +816,40 @@ document.getElementById('search').addEventListener('input', filterPageContent);
 var themeSettingsButton = document.getElementById('theme-settings-toggle');
 var themeSettingsDialog = document.getElementById('theme-settings');
 var themeChoices = Array.prototype.slice.call(document.querySelectorAll('input[name="portal-theme"]'));
+var modeChoices = Array.prototype.slice.call(document.querySelectorAll('input[name="portal-mode"]'));
 var availableThemes = themeChoices.map(function(choice) { return choice.value; });
+var availableModes = modeChoices.map(function(choice) { return choice.value; });
 var themeStorageKey = 'equalizer314-portal-theme';
-function applyTheme(theme, save) {
+var modeStorageKey = 'equalizer314-portal-mode';
+function applyAppearance(theme, mode, save) {
   var selectedTheme = availableThemes.indexOf(theme) > -1 ? theme : 'oneui8';
+  var selectedMode = availableModes.indexOf(mode) > -1 ? mode : 'light';
   document.body.setAttribute('data-theme', selectedTheme);
+  document.body.setAttribute('data-mode', selectedMode);
   themeChoices.forEach(function(choice) {
     choice.checked = choice.value === selectedTheme;
+  });
+  modeChoices.forEach(function(choice) {
+    choice.checked = choice.value === selectedMode;
   });
   if (save) {
     try {
       window.localStorage.setItem(themeStorageKey, selectedTheme);
+      window.localStorage.setItem(modeStorageKey, selectedMode);
     } catch (error) {
-      console.warn('Theme changed, but this browser could not save the preference.', error);
+      console.warn('Appearance changed, but this browser could not save the preference.', error);
     }
   }
 }
 var savedTheme = null;
+var savedMode = null;
 try {
   savedTheme = window.localStorage.getItem(themeStorageKey);
+  savedMode = window.localStorage.getItem(modeStorageKey);
 } catch (error) {
-  console.warn('Saved theme preference could not be read.', error);
+  console.warn('Saved appearance preferences could not be read.', error);
 }
-applyTheme(savedTheme, false);
+applyAppearance(savedTheme, savedMode, false);
 themeSettingsButton.addEventListener('click', function() {
   themeSettingsButton.setAttribute('aria-expanded', 'true');
   themeSettingsDialog.showModal();
@@ -828,7 +861,14 @@ themeSettingsDialog.addEventListener('close', function() {
   themeSettingsButton.focus();
 });
 themeChoices.forEach(function(choice) {
-  choice.addEventListener('change', function() { applyTheme(choice.value, true); });
+  choice.addEventListener('change', function() {
+    applyAppearance(choice.value, document.body.getAttribute('data-mode'), true);
+  });
+});
+modeChoices.forEach(function(choice) {
+  choice.addEventListener('change', function() {
+    applyAppearance(document.body.getAttribute('data-theme'), choice.value, true);
+  });
 });
 document.getElementById('close-theme-settings').addEventListener('click', function() {
   themeSettingsDialog.close();
