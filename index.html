@@ -84,12 +84,15 @@ tbody tr:hover{background:rgba(59,130,246,.11)}
 @media(max-width:600px){body{padding:16px}.recommendation-grid,.goal-grid{grid-template-columns:1fr}.card .btn{margin:0 4px 8px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 /* One UI-inspired portal theme */
-:root{color-scheme:light;--text:#171a21;--muted:#697386;--blue:#2563eb;--line:#e4e8f0;--surface:#fff;--page:#f4f6fa;--glass-edge:#e4e8f0}
-body{max-width:1120px;padding:clamp(18px,4vw,48px);background:var(--page);background-image:radial-gradient(ellipse at 92% 0%,rgba(37,99,235,.08),transparent 30%);color:var(--text);animation:none}
+:root{color-scheme:light;--text:#171a21;--muted:#697386;--blue:#2563eb;--blue-strong:#1d4ed8;--line:#e4e8f0;--surface:#fff;--page:#f4f6fa;--soft:#f6f8fc;--soft-blue:#f1f6ff;--accent-soft:#eaf1ff;--accent-ink:#1f4fae;--tab-bg:#e9edf4;--hover:#f5f8ff;--focus:#7da5f8;--glass-edge:#e4e8f0;--hero-radius:32px;--card-radius:22px;--control-radius:18px;--soft-radius:16px;--shadow:0 12px 36px rgba(32,48,80,.07);--page-background:radial-gradient(ellipse at 92% 0%,rgba(37,99,235,.08),transparent 30%)}
+body[data-theme="oneui7"]{--text:#211b35;--muted:#716b83;--blue:#6952d8;--blue-strong:#5140bd;--line:#e6e1f1;--page:#f5f2fb;--soft:#f9f7fe;--soft-blue:#f3efff;--accent-soft:#eee9ff;--accent-ink:#4e3baa;--tab-bg:#eae5f5;--hover:#f4f0ff;--focus:#9b8bea;--glass-edge:#e6e1f1;--hero-radius:30px;--card-radius:24px;--control-radius:19px;--soft-radius:17px;--shadow:0 12px 36px rgba(63,47,112,.09);--page-background:radial-gradient(ellipse at 92% 0%,rgba(105,82,216,.12),transparent 32%),linear-gradient(140deg,#f8f6fc,#f1eff9)}
+body[data-theme="oneui6"]{--text:#18212c;--muted:#697887;--blue:#087de1;--blue-strong:#0069c4;--line:#dce4eb;--page:#f2f5f8;--soft:#f3f6f8;--soft-blue:#edf6ff;--accent-soft:#e2f1ff;--accent-ink:#075da8;--tab-bg:#e4ebf1;--hover:#edf6fd;--focus:#6bb7f3;--glass-edge:#dce4eb;--hero-radius:22px;--card-radius:18px;--control-radius:14px;--soft-radius:12px;--shadow:0 3px 12px rgba(30,48,70,.06);--page-background:linear-gradient(145deg,#f7f9fb,#eff3f7)}
+body{max-width:1120px;padding:clamp(18px,4vw,48px);background:var(--page);background-image:var(--page-background);color:var(--text);animation:none}
 .page-shell{min-width:0}
-.hero{padding:clamp(24px,5vw,48px);margin-bottom:28px;border:1px solid var(--line);border-radius:32px;background:var(--surface);box-shadow:0 12px 36px rgba(32,48,80,.07)}
-.brand-lockup{display:flex;align-items:center;gap:12px;margin-bottom:32px}
-.brand-mark{display:flex;align-items:center;justify-content:center;gap:3px;width:42px;height:42px;border-radius:15px;background:#eaf1ff}
+.hero{padding:clamp(24px,5vw,48px);margin-bottom:28px;border:1px solid var(--line);border-radius:var(--hero-radius);background:var(--surface);box-shadow:var(--shadow)}
+.brand-lockup{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:32px}
+.brand-identity{display:flex;align-items:center;gap:12px}
+.brand-mark{display:flex;align-items:center;justify-content:center;gap:3px;width:42px;height:42px;border-radius:15px;background:var(--accent-soft)}
 .brand-mark span{width:3px;border-radius:4px;background:var(--blue)}
 .brand-mark span:nth-child(1),.brand-mark span:nth-child(5){height:10px}
 .brand-mark span:nth-child(2),.brand-mark span:nth-child(4){height:17px}
@@ -101,25 +104,25 @@ h1{max-width:760px;margin:0;color:var(--text);font-size:clamp(2.35rem,6vw,4.2rem
 .hero-copy{max-width:650px;margin:16px 0 26px;color:var(--muted);font-size:clamp(1rem,2vw,1.12rem);line-height:1.65}
 .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
 .hero .btn{margin:0}
-.btn{padding:11px 17px;border-radius:16px;border:1px solid #dfe7f8;background:#edf3ff;color:#1f4fae;box-shadow:none;font-size:14px;font-weight:700;backdrop-filter:none;-webkit-backdrop-filter:none}
-.btn:hover{transform:translateY(-1px);background:#e2ecff;box-shadow:0 5px 14px rgba(37,99,235,.12)}
+.btn{padding:11px 17px;border-radius:var(--soft-radius);border:1px solid var(--line);background:var(--accent-soft);color:var(--accent-ink);box-shadow:none;font-size:14px;font-weight:700;backdrop-filter:none;-webkit-backdrop-filter:none}
+.btn:hover{transform:translateY(-1px);background:var(--soft-blue);box-shadow:0 5px 14px rgba(37,99,235,.12)}
 .btn:active{transform:scale(.98)}
 .btn.blue{border-color:var(--blue);background:var(--blue);color:#fff;box-shadow:0 5px 12px rgba(37,99,235,.18)}
-.btn.blue:hover{background:#1d4ed8}
-.backup-note{margin:24px 0 0;padding:14px 16px;border-radius:16px;background:#f6f8fc;color:var(--muted);font-size:13px;line-height:1.55}
+.btn.blue:hover{background:var(--blue-strong)}
+.backup-note{margin:24px 0 0;padding:14px 16px;border-radius:var(--soft-radius);background:var(--soft);color:var(--muted);font-size:13px;line-height:1.55}
 .backup-note strong{color:var(--text)}
 .search-wrap{margin:0 0 18px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-#search{display:block;width:100%;min-height:56px;margin:0;padding:15px 20px;border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--text);font-size:15px;box-shadow:0 4px 14px rgba(32,48,80,.04);backdrop-filter:none;-webkit-backdrop-filter:none}
+#search{display:block;width:100%;min-height:56px;margin:0;padding:15px 20px;border:1px solid var(--line);border-radius:var(--control-radius);background:var(--surface);color:var(--text);font-size:15px;box-shadow:0 4px 14px rgba(32,48,80,.04);backdrop-filter:none;-webkit-backdrop-filter:none}
 #search::placeholder{color:#8a93a3}
-#search:focus{border-color:#7da5f8;box-shadow:0 0 0 4px rgba(37,99,235,.12)}
-.tabs{display:flex;width:100%;max-width:100%;gap:8px;margin:18px 0 24px;padding:5px;border:1px solid var(--line);border-radius:20px;background:#e9edf4;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
-.tab-button{flex:1 1 0;min-width:0;padding:12px 14px;border:1px solid transparent;border-radius:16px;background:transparent;color:#626d80;font-size:14px;white-space:nowrap;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+#search:focus{border-color:var(--focus);box-shadow:0 0 0 4px rgba(37,99,235,.12)}
+.tabs{display:flex;width:100%;max-width:100%;gap:8px;margin:18px 0 24px;padding:5px;border:1px solid var(--line);border-radius:20px;background:var(--tab-bg);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.tab-button{flex:1 1 0;min-width:0;padding:12px 14px;border:1px solid transparent;border-radius:var(--soft-radius);background:transparent;color:var(--muted);font-size:14px;white-space:nowrap;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
 .tab-button:hover{transform:none;border-color:transparent;background:rgba(255,255,255,.55)}
-.tab-button[aria-selected="true"]{border-color:#fff;background:var(--surface);color:var(--blue);box-shadow:0 3px 10px rgba(32,48,80,.09)}
-.tab-button:focus-visible,.category-filter:focus-visible,.btn:focus-visible{outline:3px solid #7da5f8;outline-offset:3px}
+.tab-button[aria-selected="true"]{border-color:var(--surface);background:var(--surface);color:var(--blue);box-shadow:0 3px 10px rgba(32,48,80,.09)}
+.tab-button:focus-visible,.category-filter:focus-visible,.btn:focus-visible,.theme-settings-toggle:focus-visible,.theme-choice input:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 h2{margin:0 0 16px;color:var(--text);font-size:clamp(1.45rem,3vw,2rem);letter-spacing:-.035em}
-.card,.recommendation-card,.hrir-suggestions{border:1px solid var(--line);border-radius:22px;background:var(--surface);box-shadow:0 5px 18px rgba(32,48,80,.045);backdrop-filter:none;-webkit-backdrop-filter:none}
+.card,.recommendation-card,.hrir-suggestions{border:1px solid var(--line);border-radius:var(--card-radius);background:var(--surface);box-shadow:0 5px 18px rgba(32,48,80,.045);backdrop-filter:none;-webkit-backdrop-filter:none}
 .card{padding:20px;margin-bottom:20px}
 .card::before{display:none}
 .recommendation-card{border-left:4px solid var(--category-color);padding:18px}
@@ -127,28 +130,47 @@ h2{margin:0 0 16px;color:var(--text);font-size:clamp(1.45rem,3vw,2rem);letter-sp
 .recommendation-card h4{color:var(--text)}
 .recommendation-grid{gap:12px}
 .category-filters{gap:8px}
-.category-filter{padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:#5d687b;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
-.category-filter[data-category="bass"],.category-filter[data-category="midrange"],.category-filter[data-category="vocals"],.category-filter[data-category="treble"],.category-filter[data-category="general"]{border-color:var(--line);color:#5d687b}
-.category-filter:hover{transform:none;background:#f6f8fc}
+.category-filter{padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.category-filter[data-category="bass"],.category-filter[data-category="midrange"],.category-filter[data-category="vocals"],.category-filter[data-category="treble"],.category-filter[data-category="general"]{border-color:var(--line);color:var(--muted)}
+.category-filter:hover{transform:none;background:var(--soft)}
 .category-filter[aria-pressed="true"]{border-color:var(--blue);background:var(--blue);color:#fff;box-shadow:0 4px 10px rgba(37,99,235,.16);animation:none}
 .category-tag{backdrop-filter:none;-webkit-backdrop-filter:none}
-.notice{border:1px solid #dbe7ff;border-left:4px solid var(--blue);border-radius:18px;background:#f1f6ff;color:#4f5f7a;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.notice{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:var(--card-radius);background:var(--soft-blue);color:var(--muted);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
 .notice strong{color:#263b61}
-.flat-note{border-radius:0 14px 14px 0;background:#f5f7fa;color:#667085}
+.flat-note{border-radius:0 var(--soft-radius) var(--soft-radius) 0;background:var(--soft);color:var(--muted)}
 .hrir-suggestions{padding:18px}
 .hrir-suggestions summary{color:var(--blue)}
-.hrir-category-options{border-color:var(--line);border-radius:16px;background:#f7f8fb}
+.hrir-category-options{border-color:var(--line);border-radius:var(--soft-radius);background:var(--soft)}
 .wrap{border:1px solid var(--line);border-radius:18px;background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none}
 table{font-size:14px}
 th,td{padding:12px;border-bottom:1px solid #edf0f5}
-th{position:sticky;top:0;background:#f6f8fc;color:#4b5870}
-tbody tr:hover{background:#f5f8ff}
-@media(max-width:600px){body{padding:16px}.hero{padding:24px 20px;border-radius:26px}.brand-lockup{margin-bottom:26px}.hero-actions{display:grid;grid-template-columns:1fr}.hero-actions .btn{width:100%;text-align:center}.tabs{gap:4px;padding:4px}.tab-button{padding:11px 6px;font-size:12px}.recommendation-grid,.goal-grid{grid-template-columns:1fr}.recommendation-card{padding:16px}.wrap{margin-inline:-2px}}
+th{position:sticky;top:0;background:var(--soft);color:var(--muted)}
+tbody tr:hover{background:var(--hover)}
+.theme-settings-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:var(--soft-radius);background:var(--surface);color:var(--text);cursor:pointer;box-shadow:0 3px 10px rgba(32,48,80,.06);transition:background .18s ease,transform .18s ease}
+.theme-settings-toggle:hover{background:var(--soft);transform:translateY(-1px)}
+.theme-settings-toggle svg{width:21px;height:21px}
+.theme-dialog{width:min(440px,calc(100% - 32px));max-width:none;padding:0;border:1px solid var(--line);border-radius:var(--hero-radius);background:var(--surface);color:var(--text);box-shadow:0 24px 80px rgba(18,28,48,.25)}
+.theme-dialog::backdrop{background:rgba(18,28,48,.38);backdrop-filter:blur(4px)}
+.theme-dialog-inner{padding:24px}
+.theme-dialog-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:18px}
+.theme-dialog h2{margin:0 0 6px;font-size:1.45rem}
+.theme-dialog p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.theme-dialog-close{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--muted);font-size:20px;cursor:pointer}
+.theme-options{display:grid;gap:10px;margin:0;padding:0;border:0}
+.theme-options legend{margin-bottom:10px;font-size:13px;font-weight:700}
+.theme-choice{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:var(--soft-radius);background:var(--surface);cursor:pointer;transition:border-color .18s ease,background .18s ease}
+.theme-choice:has(input:checked){border-color:var(--blue);background:var(--accent-soft)}
+.theme-choice input{width:18px;height:18px;flex:none;margin:0;padding:0;border:0;border-radius:50%;background:var(--surface);accent-color:var(--blue);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.theme-choice-copy{display:grid;gap:3px}
+.theme-choice-copy strong{font-size:14px}
+.theme-choice-copy small{color:var(--muted);font-size:12px}
+.theme-dialog-footer{display:flex;justify-content:flex-end;margin-top:18px}
+@media(max-width:600px){body{padding:16px}.hero{padding:24px 20px;border-radius:var(--hero-radius)}.brand-lockup{margin-bottom:26px}.hero-actions{display:grid;grid-template-columns:1fr}.hero-actions .btn{width:100%;text-align:center}.tabs{gap:4px;padding:4px}.tab-button{padding:11px 6px;font-size:12px}.recommendation-grid,.goal-grid{grid-template-columns:1fr}.recommendation-card{padding:16px}.wrap{margin-inline:-2px}.theme-dialog{border-radius:var(--hero-radius)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+</style></head><body data-theme="oneui8">
 <main class="page-shell">
 <header class="hero">
-<div class="brand-lockup"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span><span class="brand-name">Equalizer314<small>SOUND LIBRARY</small></span></div>
+<div class="brand-lockup"><div class="brand-identity"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span><span class="brand-name">Equalizer314<small>SOUND LIBRARY</small></span></div><button type="button" class="theme-settings-toggle" id="theme-settings-toggle" aria-label="Appearance settings" aria-haspopup="dialog" aria-controls="theme-settings" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z"></path><path d="m19.4 15 .1.1a1.8 1.8 0 0 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3 .9v.2a1.8 1.8 0 0 1-3.6 0v-.2a1.8 1.8 0 0 0-3-.9l-.1.1a1.8 1.8 0 0 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-.9-3h-.2a1.8 1.8 0 0 1 0-3.6h.2a1.8 1.8 0 0 0 .9-3l-.1-.1a1.8 1.8 0 0 1 2.5-2.5l.1.1a1.8 1.8 0 0 0 3-.9v-.2a1.8 1.8 0 0 1 3.6 0v.2a1.8 1.8 0 0 0 3 .9l.1-.1a1.8 1.8 0 0 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 .9 3h.2a1.8 1.8 0 0 1 0 3.6h-.2a1.8 1.8 0 0 0-.9 3Z"></path></svg></button></div>
 <p class="eyebrow">Make every listen yours</p>
 <h1>Find your sound.</h1>
 <p class="hero-copy">Browse community EQ presets for your headphones, speakers, and setup, or explore virtual surround profiles made for headphones.</p>
@@ -158,6 +180,17 @@ tbody tr:hover{background:#f5f8ff}
 <button type="button" class="btn" data-url="backups/Equalizer314-RESTORE.json" data-name="Equalizer314-RESTORE.json">Download preset backup</button></div>
 <p class="backup-note"><strong>About the restore backup:</strong> Includes 156 custom EQ presets only. Restore replaces the current custom-preset collection, keeps settings and bindings, and may correct invalid DSP values.</p>
 </header>
+<dialog id="theme-settings" class="theme-dialog" aria-labelledby="theme-settings-title">
+<form method="dialog" class="theme-dialog-inner">
+<div class="theme-dialog-header"><div><h2 id="theme-settings-title">Appearance</h2><p>Choose a visual style for this download page.</p></div><button type="button" class="theme-dialog-close" id="close-theme-settings" aria-label="Close appearance settings">&times;</button></div>
+<fieldset class="theme-options"><legend>Version-inspired styles</legend>
+<label class="theme-choice"><input type="radio" name="portal-theme" value="oneui8"><span class="theme-choice-copy"><strong>One UI 8</strong><small>Airy surfaces, generous curves, and soft blue accents</small></span></label>
+<label class="theme-choice"><input type="radio" name="portal-theme" value="oneui7"><span class="theme-choice-copy"><strong>One UI 7</strong><small>Violet accents, layered color, and rounded cards</small></span></label>
+<label class="theme-choice"><input type="radio" name="portal-theme" value="oneui6"><span class="theme-choice-copy"><strong>One UI 6</strong><small>Classic blue, crisp surfaces, and tighter corners</small></span></label>
+</fieldset>
+<div class="theme-dialog-footer"><button type="button" class="btn blue" id="done-theme-settings">Done</button></div>
+</form>
+</dialog>
 <div class="search-wrap"><label class="sr-only" for="search">Search recommendations, EQ presets, or HRIR profiles</label>
 <input type="search" id="search" aria-label="Search recommendations, EQ presets, or HRIR profiles" placeholder="Search presets and surround profiles..."></div>
 <div class="tabs" role="tablist" aria-label="Preset sections">
@@ -758,6 +791,54 @@ document.querySelectorAll('.category-filter').forEach(function(button) {
   });
 });
 document.getElementById('search').addEventListener('input', filterPageContent);
+var themeSettingsButton = document.getElementById('theme-settings-toggle');
+var themeSettingsDialog = document.getElementById('theme-settings');
+var themeChoices = Array.prototype.slice.call(document.querySelectorAll('input[name="portal-theme"]'));
+var availableThemes = themeChoices.map(function(choice) { return choice.value; });
+var themeStorageKey = 'equalizer314-portal-theme';
+function applyTheme(theme, save) {
+  var selectedTheme = availableThemes.indexOf(theme) > -1 ? theme : 'oneui8';
+  document.body.setAttribute('data-theme', selectedTheme);
+  themeChoices.forEach(function(choice) {
+    choice.checked = choice.value === selectedTheme;
+  });
+  if (save) {
+    try {
+      window.localStorage.setItem(themeStorageKey, selectedTheme);
+    } catch (error) {
+      console.warn('Theme changed, but this browser could not save the preference.', error);
+    }
+  }
+}
+var savedTheme = null;
+try {
+  savedTheme = window.localStorage.getItem(themeStorageKey);
+} catch (error) {
+  console.warn('Saved theme preference could not be read.', error);
+}
+applyTheme(savedTheme, false);
+themeSettingsButton.addEventListener('click', function() {
+  themeSettingsButton.setAttribute('aria-expanded', 'true');
+  themeSettingsDialog.showModal();
+  var selectedChoice = themeChoices.find(function(choice) { return choice.checked; });
+  if (selectedChoice) selectedChoice.focus();
+});
+themeSettingsDialog.addEventListener('close', function() {
+  themeSettingsButton.setAttribute('aria-expanded', 'false');
+  themeSettingsButton.focus();
+});
+themeChoices.forEach(function(choice) {
+  choice.addEventListener('change', function() { applyTheme(choice.value, true); });
+});
+document.getElementById('close-theme-settings').addEventListener('click', function() {
+  themeSettingsDialog.close();
+});
+document.getElementById('done-theme-settings').addEventListener('click', function() {
+  themeSettingsDialog.close();
+});
+themeSettingsDialog.addEventListener('click', function(event) {
+  if (event.target === themeSettingsDialog) themeSettingsDialog.close();
+});
 var dl = new URLSearchParams(location.search).get('dl');
 if (dl) forceDownload(encodeURI(dl), dl.split('/').pop(), null);
 </script></body></html>

@@ -10,6 +10,8 @@ Converted Poweramp parametric EQ presets (EqualizerAPO format), a restore backup
 * **Get the Equalizer314 app (APK releases):** https://github.com/bearinmindcat/Equalizer314/releases
 * **Master Restore Backup:** [backups/Equalizer314-RESTORE.json](backups/Equalizer314-RESTORE.json)
 
+Use the portal's gear icon to switch between One UI 6, 7, and 8-inspired web styles; your selection is saved in your browser. These are web adaptations, not themes supplied by the Android design library.
+
 This backup contains 156 custom EQ presets only; it does not include saved EQ settings or device/app bindings. Import it with the app's **Restore** option to replace the app's current custom-preset collection with these presets while keeping your settings and bindings. The app may correct invalid or out-of-range DSP setting values during import. To load just one EQ preset, download an individual `.txt` file instead.
 
 Clicking a preset name below opens the file in GitHub. Use the portal above to download files.
